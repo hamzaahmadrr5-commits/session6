@@ -1,9 +1,14 @@
-/*
 #course-title {
     color: purple;
-}*/
+}
 
+.title {
+    color: orange;
+}
 
+.title {
+    color: green;
+}
 
 h1 {
     color: navy;
@@ -12,9 +17,15 @@ h1 {
 .course-card {
     color: #374151;
 }
-.title {
-    color: orange;
+
+.course-card > p {
+    color: teal;
 }
-.title {
-    color: green;
+
+a:hover {
+    color: red;
+}
+
+a:focus-visible {
+    outline: 2px solid blue;
 }
