@@ -1,0 +1,33 @@
+:root {
+   --brand: blue;
+}
+
+h1, h2 {
+    color: var(--brand);
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.course-card {
+    background-color: #f5f5f5;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.status {
+    padding: 5px 10px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+.course-card[data-status="open"] .status {
+    background-color: lightgreen;
+}
+
+.course-card[data-status="full"] .status {
+    background-color: lightgray;
+}
