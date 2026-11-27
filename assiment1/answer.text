@@ -1,0 +1,17 @@
+1. مسار ملف CSS من الصفحة الرئيسية index.html:
+
+href="styles.css"
+
+2. مسار ملف CSS من صفحة pages/courses.html:
+
+href="../styles.css"
+
+3. الـ Selector الذي ينسق حالة الكورس المكتمل:
+
+.course-card[data-status="full"] .status
+
+4. شرح الـ Selector:
+
+يختار العنصر الذي يحمل class="status" والموجود داخل بطاقة تحمل class="course-card" وقيمة data-status="full".
+
+يطبق لون الخلفية الرمادي على عنصر الحالة فقط، وليس على البطاقة كاملة أو وصف الكورس.
